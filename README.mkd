@@ -32,5 +32,4 @@ strategies for managing polymicrobial infections.
 | `Growth_&_biofilm_assays/` | R scripts for growth and biofilm assays |
 
 Each script folder contains its own documentation describing inputs, outputs,
-and required R packages. Set the working directory and adjust file paths, group
-labels, and condition palettes at the top of each script before running.
+and required R packages.
